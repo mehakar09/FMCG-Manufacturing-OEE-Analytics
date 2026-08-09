@@ -1,0 +1,6 @@
+SKU_ID,Product_Name,Category,Ideal_Cycle_Time_Sec,Target_Quality_Percent
+SKU101,Wheat Flour,Staples,3.5,99.2
+SKU102,Potato Chips,Snacks,5.5,98.3
+SKU103,Instant Noodles,Ready To Eat,6.8,98.0
+SKU104,Biscuits,Bakery,5.2,98.8
+SKU105,Hard Candy,Confectionery,4.8,97.8

@@ -1,0 +1,9 @@
+Line_ID,Line_Name,Rated_Capacity,Machine_Age_Years,Target_OEE
+L01,Line 1,9000,2,85
+L02,Line 2,8800,3,85
+L03,Line 3,7600,7,85
+L04,Line 4,7400,5,85
+L05,Line 5,6900,4,85
+L06,Line 6,6600,6,85
+L07,Line 7,6000,8,85
+L08,Flexible Line,6200,3,85
